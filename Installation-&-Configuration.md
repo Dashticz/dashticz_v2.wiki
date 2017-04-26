@@ -7,3 +7,7 @@ Go to the domoticx\www\<subfolder>\custom folder, copy CONFIG_DEFAULT.js to CONF
 
 In a internet browser you can now access Dashticz by accessing `http://192.168.1.3:8084/<subfolder>/index.html `
 Further configuration can be done and will be converd in the Configuration section. 
+
+## Configuration
+All of the configuration is done in the \domoticz\www\<subfolder>\custom\CONFIG.js file. The next part explains the basic options.
+
