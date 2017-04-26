@@ -10,4 +10,3 @@ Further configuration can be done and will be converd in the Configuration secti
 
 ## Configuration
 All of the configuration is done in the \domoticz\www\<subfolder>\custom\CONFIG.js file. The next part explains the basic options.
-
