@@ -1,7 +1,5 @@
 # Welcome to the dashticz_v2 wiki!
 
-
-
 Dashticz has evolved to the next version v2.0, with support for:
 
 - Most Domoticz-devices
