@@ -56,7 +56,6 @@
     config['standby_call_url_on_end'] = '' ;
     config['hide_off_button'] = 1;
 
-<br>
 | Parameter | Value | Example | Description |
 |-----------|-------|---------|-------------|
 | domoticz_ip | String | 'http://192.168.1.3:8084'| IP Address and Portnumber of your Domoticz installation|
