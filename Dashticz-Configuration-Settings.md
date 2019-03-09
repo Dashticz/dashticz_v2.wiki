@@ -1,4 +1,5 @@
-===Custom Parameters===
+## Custom Parameters
+
     config['domoticz_ip'] = 'http://192.168.1.3:8084';
     config['user_name'] = 'domoticz username';
     config['pass_word'] = 'domoticz password';
@@ -55,17 +56,10 @@
     config['standby_call_url_on_end'] = '' ;
     config['hide_off_button'] = 1;
 
-</code>
 <br>
-{| class="wikitable"
-! style="font-weight: bold; color: white; background-color: orange; text-align: left;" | Paramater
-! style="font-weight: bold; color: white; background-color: orange; text-align: left;" | Value
-! style="font-weight: bold; color: white; background-color: orange; text-align: left;" | Description
-|-
-| config['domoticz_ip'] = 
-| 'http://192.168.1.3:8084';
-| IP Address and Portnumber of your Domoticz installation
-|-
+| Parameter | Value | Example | Description |
+|-----------|-------|---------|-------------|
+| domoticz_ip | String | 'http://192.168.1.3:8084'| IP Address and Portnumber of your Domoticz installation|
 | config['user_name'] = 
 | 'username'
 | Domoticz username
