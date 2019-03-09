@@ -1,60 +1,20 @@
-## Custom Parameters
+## Parameters
+Dashticz can be configured via the parameters listed in the table below.
 
+    config = {}                                                 //only once!
+    config[<parameter>] = <value>;
+
+Example for a minimal configuration:
+
+    config = {}                                                 //only once!
     config['domoticz_ip'] = 'http://192.168.1.3:8084';
     config['user_name'] = 'domoticz username';
     config['pass_word'] = 'domoticz password';
-    config['loginEnabled'] = 0;
     config['app_title'] = 'Dashticz';
     config['domoticz_refresh'] = '5';
     config['dashticz_refresh'] = '60';
-    config['default_news_url'] = 'http://www.nu.nl/rss/algemeen';
-    config['news_scroll_after'] = '7';
-    config['standby_after'] = 0;
-    config['auto_swipe_back_to'] = 1;
-    config['auto_swipe_back_after'] = '10';
-    config['auto_slide_pages'] = 0;
-    config['slide_effect'] = 'slide';
-    config['standard_graph'] = 'month';
-    config['language'] = 'nl_NL';
-    config['timeformat'] = 'DD-MM-YY HH:mm';
-    config['calendarformat'] = 'dd DD.MM HH:mm';
-    config['calendarlanguage'] = 'nl_NL';
-    config['calendarurl'] = 0;
-    config['boss_stationclock'] = 'RedBoss';
-    config['gm_api'] = 'AIzaSyD9fNWJVBKWzJwwPiovjDYabTFc0n22AAw';
-    config['gm_zoomlevel'] = 0;
-    config['gm_latitude'] = 0;
-    config['gm_longitude'] = 0;
-    config['wu_api'] = 'a14940b730424939';
-    config['wu_city'] = 'Eindhoven';
-    config['wu_name'] = '';
-    config['wu_country'] = 'NL';
-    config['idx_moonpicture'] = 0;
-    config['switch_horizon'] = 0;
-    config['host_nzbget'] = 'http://192.168.1.3:6789';
-    config['spot_clientid'] = '1112f16564cf4f4d93ccbe8b52c58a44';
-    config['selector_instead_of_buttons'] = 0;
     config['auto_positioning'] = 1;
     config['use_favorites'] = 1;
-    config['last_update'] = 1;
-    config['hide_topbar'] = 0;
-    config['hide_seconds'] = 0;
-    config['hide_seconds_stationclock'] = 0;
-    config['use_fahrenheit'] = 0;
-    config['use_beaufort'] = 0;
-    config['translate_windspeed'] = 1;
-    config['static_weathericons'] = 1;
-    config['hide_mediaplayer'] = 0;
-    config['settings_icons'] = ["settings", "fullscreen"];
-    config['shortdate'] = 'D MMM';
-    config['longdate'] = 'D MMMM YYYY';
-    config['shorttime'] = 'HH:mm';
-    config['longtime'] = 'HH:mm:ss';
-    config['weekday'] = 'dddd';
-    config['no_rgb'] = 1;
-    config['standby_call_url'] = '' ;
-    config['standby_call_url_on_end'] = '' ;
-    config['hide_off_button'] = 1;
 
 | Parameter | Value | Example | Description |
 |-----------|-------|---------|-------------|
