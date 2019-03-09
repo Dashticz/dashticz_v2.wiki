@@ -1,5 +1,5 @@
 ## Parameters
-Dashticz can be configured via the parameters listed in the table below.
+Dashticz can be configured via custom/CONFIG.js as follows:
 
     config = {}                                                 //only once!
     config[<parameter>] = <value>;
@@ -15,6 +15,8 @@ Example for a minimal configuration:
     config['dashticz_refresh'] = '60';
     config['auto_positioning'] = 1;
     config['use_favorites'] = 1;
+
+Full list of parameters:
 
 | Parameter | Value | Example | Description |
 |-----------|-------|---------|-------------|
