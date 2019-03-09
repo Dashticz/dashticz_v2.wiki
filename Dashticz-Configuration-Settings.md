@@ -11,40 +11,24 @@ Example for a minimal configuration:
     config['user_name'] = 'domoticz username';
     config['pass_word'] = 'domoticz password';
     config['app_title'] = 'Dashticz';
-    config['domoticz_refresh'] = '5';
-    config['dashticz_refresh'] = '60';
-    config['auto_positioning'] = 1;
-    config['use_favorites'] = 1;
+    config['domoticz_refresh'] = 5;
+    config['dashticz_refresh'] = 60;
+    config['auto_positioning'] = true;
+    config['use_favorites'] = true;
 
 Full list of parameters:
 
 | Parameter | Value | Example | Description |
 |-----------|-------|---------|-------------|
-| domoticz_ip | String | 'http://192.168.1.3:8084'| IP Address and Portnumber of your Domoticz installation|
+| domoticz_ip | [url] | 'http://192.168.1.3:8084'| IP Address and Portnumber of your Domoticz installation|
 | user_name | String | 'john' | Domoticz username |
 | pass_word | String | 'secret' | Domoticz password |
+| loginEnabled | Boolean | true | Enable if you want a login form to dashticz |
+| app_title | String | 'Dashticz' | Name of the Dashboard - Shows in the Topbar (see also: [Topbar](https://www.domoticz.com/wiki/Dashticz_V2_-_Custom_Applications#Module_-_Topbar))
+|domoticz_refresh | Number | 5 | Number of seconds to get the information from Domoticz|
+|dashticz_refresh| Number | 60 | Number of minutes to refresh the Dashticz Dashboard|
+|default_news_url | [url] | 'http://www.nu.nl/rss/algemeen' | URL of the default news feed |
 
-|-
-| config['loginEnabled'] = 
-| 0 / 1
-| Enable if you want a login form to dashticz
-|-
-| config['app_title'] 
-| 'Dashticz'
-| Name of the Dashboard - Shows in the Topbar (see also: http://www.domoticz.com/wiki/Dashticz_V2_-_Custom_Applications#Module_-_Topbar)
-|-
-| config['domoticz_refresh']
-| [SECONDS]
-| Number of seconds to get the information from Domoticz
-|-
-| config['dashticz_refresh']
-| [SECONDS]
-| Number of seconds to refresh the Dashticz Dashboard
-|-
-| | config['default_news_url']
-| [RSSFEED URL]
-| e.g. 'http://www.nu.nl/rss/algemeen'
-if this doesn't work, try adding <nowiki>'https://cors-anywhere.herokuapp.com/'</nowiki> in front of the URL (i.e. <nowiki>'https://cors-anywhere.herokuapp.com/http://www.nu.nl/rss/algemeen'</nowiki>)
 |-
 | config['news_scroll_after'] 
 | [SECONDS]
