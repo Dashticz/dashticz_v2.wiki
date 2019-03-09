@@ -59,15 +59,9 @@
 | Parameter | Value | Example | Description |
 |-----------|-------|---------|-------------|
 | domoticz_ip | String | 'http://192.168.1.3:8084'| IP Address and Portnumber of your Domoticz installation|
+| user_name | String | 'john' | Domoticz username |
+| pass_word | String | 'secret' | Domoticz password |
 
-
-| config['user_name'] = 
-| 'username'
-| Domoticz username
-|-
-| config['pass_word'] = 
-| 'password'
-| Domoticz password 
 |-
 | config['loginEnabled'] = 
 | 0 / 1
