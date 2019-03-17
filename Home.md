@@ -12,6 +12,4 @@ Dashticz has evolved to the next version v2.0, with support for:<br>
 - And many more.....
 <br>
 <br>
-More information about Dashticz v2.0 can now be found at: https://github.com/robgeerts/dashticz_v2/tree/master<br>
-
-Find the complete wiki at [https://www.domoticz.com/wiki/Dashticz_V2](https://www.domoticz.com/wiki/Dashticz_V2)
+More information about Dashticz v2.0 can now be found at the original [wiki](https://www.domoticz.com/wiki/Dashticz_V2) or at [Github](https://github.com/robgeerts/dashticz_v2/tree/master)<br>
