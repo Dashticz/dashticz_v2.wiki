@@ -18,9 +18,10 @@ Example for a minimal configuration:
 
 Full list of parameters:
 
-| Parameter | Value | Example | Description |
-|-----------|-------|---------|-------------|
-| domoticz_ip | [url] | 'http://192.168.1.3:8084'| IP Address and Portnumber of your Domoticz installation|
+|Parameter|	Description
+|:---			|	:---
+domoticz_ip | IP Address and Portnumber of your Domoticz installation <BR> `http://192.168.1.3:8084'`
+
 | user_name | String | 'john' | Domoticz username |
 | pass_word | String | 'secret' | Domoticz password |
 | loginEnabled | Boolean | true | Enable if you want a login form to dashticz |
