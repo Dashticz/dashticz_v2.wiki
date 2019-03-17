@@ -1,5 +1,10 @@
-[Home](./)
+[**Home**](./wiki)  
+[**What's New**](What's-New)   
+[**Contributing**](Contributing)
 
-[Configuration](./Dashticz-Configuration-Settings)
-## Block types
+**Getting Started**
+- [Installation]
+- [Configuration](./Dashticz-Configuration-Settings)
+
+**Block types
 [Domoticz blocks](./Domoticz-blocks:-Block-definition-and-block-parameters)
