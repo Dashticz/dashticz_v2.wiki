@@ -11,7 +11,6 @@ Dashticz has evolved to the next version v2.0, with support for:<br>
 - Moon phases
 - And many more.....
 <br>
-![Dashticz image](https://camo.githubusercontent.com/d1e6ad3242567a419eb8c6174aca095ec5e1112e/687474703a2f2f692e696d6775722e636f6d2f39444263704e642e6a7067)
 <br>
 More information about Dashticz v2.0 can now be found at: https://github.com/robgeerts/dashticz_v2/tree/master<br>
 
