@@ -3,7 +3,7 @@
 [**Contributing**](Contributing)
 
 **Getting Started**
-- [Installation]
+- [Installation](Installation)
 - [Configuration](./Dashticz-Configuration-Settings)
 
 **Block types
