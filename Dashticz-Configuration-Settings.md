@@ -20,24 +20,19 @@ Full list of parameters:
 
 |Parameter|	Description
 |:---			|	:---
-domoticz_ip | IP Address and Portnumber of your Domoticz installation <BR> `http://192.168.1.3:8084'`
+domoticz_ip | IP Address and Portnumber of your Domoticz installation <BR> `'http://192.168.1.3:8084'`
+user_name | Domoticz username<BR>`''` = No username (default) <BR>`'john'` = Use 'john' as Domoticz username
+pass_word | Domoticz password <BR>`''` = No password (default) <BR>`'secret'` = Use 'secret' as Domoticz password
+loginEnabled | Enable if you want a login form to dashticz<BR>`false` = No login form (default)<BR>`true` = Login form
+app_title | Name of the Dashboard - Shows in the [Topbar](https://www.domoticz.com/wiki/Dashticz_V2_-_Custom_Applications#Module_-_Topbar)<BR>`'Dashticz'` = Show 'Dashticz' in the top bar
+domoticz_refresh | Number of seconds to get the information from Domoticz<BR>`5` = Refresh of Domoticz data every 5 seconds
+dashticz_refresh| Number of minutes to refresh the Dashticz Dashboard<BR>`60` = Refresh of the Dashticz dashboard every 60 minutes
+default_news_url | URL of the default news feed <BR>`'http://www.nu.nl/rss/algemeen'` = Example for nu.nl
+news_scroll_after | Enter the ammount in seconds (delay) <BR>`5` = Scroll the news message every 5 seconds
+standby_after | Enter the amount of minutes<BR>`0` = No standby mode(default)<BR>`1..1000` = Switch to standby after `<value>` minutes
 
-| user_name | String | 'john' | Domoticz username |
-| pass_word | String | 'secret' | Domoticz password |
-| loginEnabled | Boolean | true | Enable if you want a login form to dashticz |
-| app_title | String | 'Dashticz' | Name of the Dashboard - Shows in the Topbar (see also: [Topbar](https://www.domoticz.com/wiki/Dashticz_V2_-_Custom_Applications#Module_-_Topbar))
-|domoticz_refresh | Number | 5 | Number of seconds to get the information from Domoticz|
-|dashticz_refresh| Number | 60 | Number of minutes to refresh the Dashticz Dashboard|
-|default_news_url | [url] | 'http://www.nu.nl/rss/algemeen' | URL of the default news feed |
-
-|-
-| config['news_scroll_after'] 
-| [SECONDS]
-| Enter the ammount in seconds (delay)
-|-
-| config['standby_after']
 | 0 / [MINUTES]
-| Enter the amount of minutes like: 5 (5 minutes)
+|  like: 5 (5 minutes)
 |-
 | config['auto_swipe_back_to']
 | [SCREEN NR]
