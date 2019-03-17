@@ -1,4 +1,4 @@
-[**Home**](./wiki)  
+[**Home**](https://github.com/Dashticz/dashticz_v2/wiki)  
 [**What's New**](What's-New)   
 [**Contributing**](Contributing)
 
